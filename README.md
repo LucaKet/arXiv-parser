@@ -1,6 +1,19 @@
 # arXiv Parser
 [_Note: this project was coded using AI (DeepSeek v4 flash/pro + 'pi' coding agent)_.]
 
+## Usage
+
+```bash
+# Today's digest (exact announcement batch)
+python3 -m arxiv_parser
+
+# A specific date, e.g. replaying a past digest
+python3 -m arxiv_parser --date 2026-10-02
+
+# Without ranking 
+python3 -m arxiv_parser --no-rank
+```
+
 ## Idea
 Instead of viewing arXiv's paper each day listed by order of publication, 
 I think a better idea would be to have some AI go through all the entries
@@ -98,21 +111,6 @@ corresponding values in the [llm] section of `config.toml`.
    - `[ranker]` controls ranking behavior: `temperature`, `max_retries`,
      and the two-pass settings `two_pass_threshold` and `refine_top`.
 
-## Usage
-
-```bash
-# Today's digest (exact announcement batch)
-python3 -m arxiv_parser
-
-# A specific date, e.g. replaying a past digest
-python3 -m arxiv_parser --date 2026-10-02
-
-# Fetch without ranking (even if an LLM is configured)
-python3 -m arxiv_parser --no-rank
-
-# Check what would be written without writing it
-python3 -m arxiv_parser --dry-run
-```
 
 
 ## Notes 
