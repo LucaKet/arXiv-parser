@@ -1,5 +1,5 @@
 # arXiv Parser
-[_Note: this project was coded using AI (DeepSeek v4 flash/pro + the 'pi' coding agent)_.]
+[_Note: this project was coded using AI (DeepSeek v4 flash/pro + 'pi' coding agent)_.]
 
 ## Idea
 Instead of viewing arXiv's paper each day listed by order of publication, 
@@ -23,7 +23,8 @@ prompt (written in 'interests.md') describing his/her interests.
 The LLM then goes over the prompt and the entries, and spits out a permutation 
 of the listings, for example: [3,1,2].
 
-This will generate a file 'date.md' containing the full entries (titles+authors+abstracts)
+This will generate a file date.md format (yyyy-mm-dd.md) containing 
+the full entries (titles+authors+abstracts)
 in the new order, in this case it would be:
 1. 'example C'
 2. 'example A'
